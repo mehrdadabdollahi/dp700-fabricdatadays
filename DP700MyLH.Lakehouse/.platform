@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "DP700MyLH"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "16806148-0c82-bf0c-45a2-f15dff0b70c9"
+  }
+}
