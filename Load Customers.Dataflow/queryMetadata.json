@@ -1,0 +1,41 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {},
+  "name": "Load Customers",
+  "queryGroups": [],
+  "documentLocale": "en-GB",
+  "queriesMetadata": {
+    "DefaultDestination": {
+      "queryId": "3d9ae0cc-098c-4e73-9755-e78f82b75c44",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "customers_1 csv": {
+      "queryId": "8ec629e7-b4c9-4392-b3ac-6dde60bca566",
+      "queryName": "customers_1 csv"
+    },
+    "customers_2 csv": {
+      "queryId": "cc11dbc2-f0ae-4fda-96c6-1dfbf89d3216",
+      "queryName": "customers_2 csv"
+    },
+    "customers_1 csv_DataDestination": {
+      "queryId": "a91c87ae-bb6e-42b4-87ad-b0d25104170b",
+      "queryName": "customers_1 csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Warehouse",
+      "kind": "Warehouse",
+      "connectionId": "{\"ClusterId\":\"c872ee6e-2526-476a-a999-9ffcf0c8c79c\",\"DatasourceId\":\"2e1e35ce-fc88-4b05-bb11-d1628291a813\"}"
+    },
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"c872ee6e-2526-476a-a999-9ffcf0c8c79c\",\"DatasourceId\":\"3f8ede2f-d197-418a-a826-35c97c60788c\"}"
+    }
+  ]
+}

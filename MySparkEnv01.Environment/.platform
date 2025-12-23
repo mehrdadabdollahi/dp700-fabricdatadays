@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "MySparkEnv01",
+    "description": "Environment"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "277b6c89-ee2c-ab09-4ba6-ca7aaf6fd6b9"
+  }
+}

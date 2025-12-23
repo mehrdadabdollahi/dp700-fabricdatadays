@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "DP700MyWH"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e1129d3a-e1f1-9f0a-4bd5-c83aea31379a"
+  }
+}

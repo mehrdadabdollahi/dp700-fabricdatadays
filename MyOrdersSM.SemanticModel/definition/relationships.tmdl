@@ -1,0 +1,12 @@
+relationship cbe6388f-4596-3cc2-a4c0-c8bf5d5f767c
+	crossFilteringBehavior: bothDirections
+	relyOnReferentialIntegrity
+	fromColumn: FactOrders.CustomerID
+	toColumn: DimCustomer.CustomerID
+
+relationship 0d8cc7c9-b2d5-1539-c88f-beba5a8e1abd
+	crossFilteringBehavior: bothDirections
+	relyOnReferentialIntegrity
+	fromColumn: FactOrders.ProductID
+	toColumn: DimProduct.ProductID
+
